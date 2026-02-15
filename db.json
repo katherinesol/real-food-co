@@ -1,0 +1,93 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Real Food Co.",
+      "description": "Real Ingredients, Real Fuel",
+      "phone_number": "416-533-2278"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Peanut Butter Cup",
+      "brand": "Honey Mamas",
+      "description": "Creamy peanut butter, crunchy roasted peanuts, and smooth raw honey",
+      "category": "Snacks",
+      "price": 6.99,
+      "image": "https://honeymamas.com/cdn/shop/files/1-PB_Cup.jpg?v=1760585922&width=600"
+    },
+    {
+      "id": 2,
+      "name": "Peanut Butter Cookie",
+      "brand": "Honey Mamas",
+      "description": "Crunchy peanuts and house-made peanut butter truffle bar",
+      "category": "Snacks",
+      "price": 6.99,
+      "image": "https://honeymamas.com/cdn/shop/files/1-PB_Cookie.jpg?v=1760585636&width=600"
+    },
+    {
+      "id": 3,
+      "name": "Peanut Butter Chocolate Chip",
+      "brand": "Fronen",
+      "description": "Dairy-free ice cream made with only 7 ingredients, naturally sweetened with honey",
+      "category": "Frozen",
+      "price": 9.99,
+      "image": "https://www.eatfronen.com/cdn/shop/files/Fronen_Product-ImagesFronen_PBChocolateChip_Front-Sprouts_600x.png?v=1737684010"
+    },
+    {
+      "id": 4,
+      "name": "Salted Caramel",
+      "brand": "Fronen",
+      "description": "Smooth dairy-free ice cream with pink sea salt, made with only 4 ingredients",
+      "category": "Frozen",
+      "price": 9.99,
+      "image": "https://www.eatfronen.com/cdn/shop/files/Fronen_Product-ImagesFronen_Caramel_Front_png_600x.png?v=1737997068"
+    },
+    {
+      "id": 5,
+      "name": "Coconut Cream Dark Chocolate",
+      "brand": "Endorfin",
+      "description": "54% cacao dark chocolate with caramelized coconut cream, vegan and organic",
+      "category": "Snacks",
+      "price": 4.99,
+      "image": "https://endorfinfoods.com/cdn/shop/files/Coconut_Cream_Pouch.webp?v=1733251454&width=600"
+    },
+    {
+      "id": 6,
+      "name": "Sea Salt Dark Chocolate",
+      "brand": "Endorfin",
+      "description": "82% cacao with crunchy cacao nibs and Peruvian pink salt",
+      "category": "Snacks",
+      "price": 4.99,
+      "image": "https://endorfinfoods.com/cdn/shop/files/Dark_SaltyPouch.webp?v=1733251691&width=600"
+    },
+    {
+      "id": 7,
+      "name": "Vanilla Bean Chocolate",
+      "brand": "Endorfin",
+      "description": "70% cacao with Madagascar Bourbon vanilla, silky smooth",
+      "category": "Snacks",
+      "price": 4.99,
+      "image": "https://endorfinfoods.com/cdn/shop/files/Vanilla_Bean_Pouch.webp?v=1733251848&width=600"
+    },
+    {
+      "id": 8,
+      "name": "Unsweetened Almond Milk",
+      "brand": "Malk",
+      "description": "Organic almonds, water, and Himalayan pink salt. No gums, no oils",
+      "category": "Beverages",
+      "price": 11.99,
+      "image": "https://malkorganics.com/cdn/shop/files/Almond_Tetra_01.png?v=1747855329&width=600"
+    },
+    {
+      "id": 9,
+      "name": "Vanilla Almond Milk",
+      "brand": "Malk",
+      "description": "Organic almonds with pure vanilla extract and Himalayan pink salt",
+      "category": "Beverages",
+      "price": 11.99,
+      "image": "https://malkorganics.com/cdn/shop/files/Almond_Vanilla_01.png?v=1747855038&width=600"
+    }
+  ]
+}
